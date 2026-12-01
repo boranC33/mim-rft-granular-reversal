@@ -1,0 +1,68 @@
+{
+  "time_abs_s": 4.768378199648086,
+  "time_rel_s": 1.7500004997265077,
+  "dwell_to_return_mm": 0.6000024986321577,
+  "plate_bounds_mm": [
+    [
+      4.899997501431955,
+      -6.0,
+      10.782756805131084
+    ],
+    [
+      5.8999975014319554,
+      6.0,
+      25.782756805131083
+    ]
+  ],
+  "com_mm": [
+    5.3999975014319554,
+    3.769703312416142e-16,
+    18.282756805131104
+  ],
+  "faces": {
+    "minus_x": {
+      "contacts": 73,
+      "load_mN": 1.657086381217414,
+      "signed_fx_mN": 1.657086381217414,
+      "cp_z_mm": 11.348514747702106,
+      "height_above_bottom_mm": 0.5657579425710213,
+      "moment_y_uNm": -11.49063807743061,
+      "normal_vector_mN": [
+        1.657086381217414,
+        -0.38508082695461465,
+        0.059139333928046246
+      ],
+      "native_geometry_face_fx_mN": 1.7244004743222252
+    },
+    "plus_x": {
+      "contacts": 157,
+      "load_mN": 1.048322745200387,
+      "signed_fx_mN": -1.048322745200387,
+      "cp_z_mm": 13.391529947724482,
+      "height_above_bottom_mm": 2.6087731425933973,
+      "moment_y_uNm": 5.127584366554377,
+      "normal_vector_mN": [
+        -1.0483227452003865,
+        0.0,
+        0.0
+      ],
+      "native_geometry_face_fx_mN": -1.0483227452003867
+    }
+  },
+  "delta_z_right_minus_left_mm": 2.043015200022376,
+  "sum_fx_mN": 0.608763636017027,
+  "sum_my_uNm": -6.363053710876233,
+  "plate_contact_count": 267,
+  "mixed_face_count": 0,
+  "mixed_face_abs_normal_x_mN": 0.0,
+  "triangle_list_geometry_column_zero_based": 0,
+  "whole_plate_force_mN": [
+    0.8391262012350578,
+    -0.3176158269115583,
+    0.8005167062682775
+  ],
+  "whole_plate_my_about_com_uNm": -7.856551361443834,
+  "whole_force_residual_N": 9.529267474524037e-19,
+  "whole_moment_residual_Nm": 3.4144989710325696e-21,
+  "definition": "Full face width; unique single-wide-face contact sets; particle-on-plate native normal force projected on inward face normal; pressure center weighted by this compressive component; M_y is the first moment of those horizontal components about the plate COM."
+}

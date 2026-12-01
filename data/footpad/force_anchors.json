@@ -1,0 +1,25 @@
+{
+  "waveform_anchors": {
+    "Smooth": {
+      "initial_compression_N": 214.55527,
+      "mid_compression_N": 1.83584,
+      "mid_drag_N": 2.83149
+    },
+    "Domed": {
+      "initial_compression_N": 221.65161,
+      "mid_compression_N": 4.28192,
+      "mid_drag_N": 5.66814
+    },
+    "Spiked": {
+      "initial_compression_N": 234.41801,
+      "mid_compression_N": 3.33387,
+      "mid_drag_N": 4.27771
+    }
+  },
+  "missing_predrag_compression": {
+    "R2": {
+      "peak_compression_N": 209.528,
+      "hold_duration_s": 3.0520000000001346
+    }
+  }
+}

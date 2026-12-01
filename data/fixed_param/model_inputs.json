@@ -1,0 +1,352 @@
+{
+  "description": "Fixed-parameter command segments, strip initial conditions and final integration step limits.",
+  "origin": {
+    "command_design_sha256": "86bb446093f792f189099df03c46ceec6aec0dc4d5aafa3f0651f42fcc6e28a2",
+    "calibration_sha256": "e350537c8032c7b3d2b69f1f9321b67d1177a601d55ba2cb4a62a661252d12b4",
+    "calibration_lock_sha256": "d6938fc4d468575b43e586e708356a3918038af305298b38cb11ed9e2f127674",
+    "prediction_lock_sha256": "dc0ad44d134d4982b03c9eebab004d160d8c2315c02f4c38281c1895033d7033",
+    "constitutive_extension_sha256": "4d3d7022cc7955433b510b64ff8aca643df42f5af3168c11e6591ec227eb63fd",
+    "command_and_prediction_adapter_sha256": "598a0b0c4686efdf0c66b68c6aa162f7cef4efe6f885dbe2e18e55da3a855084",
+    "contact_kernel_sha256": "84547f27e0cf825080502bfe246e26da31a72675f5b8e1534fdf3ac658f2fcaf",
+    "two_length_kernel_sha256": "283096b992dccf572a31f7d9a66b04381ef1f6814bc16be78300e2f4df8272c3"
+  },
+  "command_segment_columns": [
+    "start_s",
+    "end_s",
+    "start_mm",
+    "end_mm",
+    "start_velocity_mm_s",
+    "end_velocity_mm_s"
+  ],
+  "time_origin_s": 0.48,
+  "command_protocols": {
+    "soft_braking": {
+      "duration_s": 2.34,
+      "phase_transition_s": [
+        1.64,
+        1.74,
+        1.74
+      ],
+      "segments": [
+        [
+          0.48,
+          0.5,
+          0.0,
+          0.05,
+          0.0,
+          5.0
+        ],
+        [
+          0.5,
+          1.6400000000000001,
+          0.05,
+          5.75,
+          5.0,
+          5.0
+        ],
+        [
+          1.6400000000000001,
+          1.7400000000000002,
+          5.75,
+          6.0,
+          5.0,
+          0.0
+        ]
+      ]
+    },
+    "slow_reversal_2_mm_s": {
+      "duration_s": 2.6,
+      "phase_transition_s": [
+        1.7,
+        1.72,
+        2.48
+      ],
+      "segments": [
+        [
+          0.48,
+          0.5,
+          0.0,
+          0.05,
+          0.0,
+          5.0
+        ],
+        [
+          0.5,
+          1.6800000000000002,
+          0.05,
+          5.95,
+          5.0,
+          5.0
+        ],
+        [
+          1.6800000000000002,
+          1.7000000000000002,
+          5.95,
+          6.0,
+          5.0,
+          0.0
+        ],
+        [
+          1.72,
+          1.73,
+          6.0,
+          5.99,
+          0.0,
+          -2.0
+        ],
+        [
+          1.73,
+          2.4699999999999998,
+          5.99,
+          4.51,
+          -2.0,
+          -2.0
+        ],
+        [
+          2.4699999999999998,
+          2.4799999999999995,
+          4.51,
+          4.5,
+          -2.0,
+          0.0
+        ]
+      ]
+    },
+    "fast_reversal_6_mm_s": {
+      "duration_s": 2.1,
+      "phase_transition_s": [
+        1.7,
+        1.72,
+        1.98
+      ],
+      "segments": [
+        [
+          0.48,
+          0.5,
+          0.0,
+          0.05,
+          0.0,
+          5.0
+        ],
+        [
+          0.5,
+          1.6800000000000002,
+          0.05,
+          5.95,
+          5.0,
+          5.0
+        ],
+        [
+          1.6800000000000002,
+          1.7000000000000002,
+          5.95,
+          6.0,
+          5.0,
+          0.0
+        ],
+        [
+          1.72,
+          1.73,
+          6.0,
+          5.97,
+          0.0,
+          -6.0
+        ],
+        [
+          1.73,
+          1.97,
+          5.97,
+          4.53,
+          -6.0,
+          -6.0
+        ],
+        [
+          1.97,
+          1.98,
+          4.53,
+          4.5,
+          -6.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "common_parameters": {
+    "kappa_ss_Pa_per_m": 52400.19735435926,
+    "Kbar_Pa_per_m": 1821368.0275201222,
+    "beta": 1.0,
+    "eta": -0.0824003656162928,
+    "tau_E_s": 0.023702621121933967,
+    "r_E": 0.55,
+    "L_g_bar_mm": 3.9222548711742493,
+    "gamma_L": -1.0,
+    "initial_P_mN": [
+      0.0,
+      0.1348248809292272,
+      0.3849777508708541,
+      0.4385003986512303,
+      0.601354726811652,
+      0.7759461015763589,
+      0.0,
+      0.1196310159363221,
+      0.3190609844858578,
+      0.2946502398591027,
+      0.6811772312481029,
+      0.4695002755528474
+    ],
+    "initial_g_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "lambda_s": 0.028769692103876778
+  },
+  "models": {
+    "Classical 3D-RFT": {
+      "variant": "classical",
+      "parameter_overrides": {},
+      "step_limits_s": {
+        "soft_braking": 0.000125,
+        "slow_reversal_2_mm_s": 0.000125,
+        "fast_reversal_6_mm_s": 0.000125
+      },
+      "origin_prediction_archive_sha256": "9420c353adca946bad101168aa0f498b861ae4e5994945e0ec74d96b290ac891"
+    },
+    "Single-length interface": {
+      "variant": "single_length",
+      "parameter_overrides": {},
+      "step_limits_s": {
+        "soft_braking": 0.000125,
+        "slow_reversal_2_mm_s": 0.000125,
+        "fast_reversal_6_mm_s": 0.000125
+      },
+      "origin_prediction_archive_sha256": "efcbc7f141836062d84a267108f0d980239e54d88cc125aa1e5b4dfa8ed5a584"
+    },
+    "Baseline MIM-RFT": {
+      "variant": "two_length",
+      "parameter_overrides": {},
+      "step_limits_s": {
+        "soft_braking": 0.000125,
+        "slow_reversal_2_mm_s": 0.000125,
+        "fast_reversal_6_mm_s": 0.000125
+      },
+      "origin_prediction_archive_sha256": "4b43da8b0d5255e26042db337d2667bc3322346383b34fe1d6c4e64d6bb2f8b1"
+    },
+    "Flow-rejuvenated MIM-RFT": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "Ly_mm": 0.5912389196405695
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025,
+        "slow_reversal_2_mm_s": 0.00025,
+        "fast_reversal_6_mm_s": 0.00025
+      },
+      "origin_prediction_archive_sha256": "e7e2d23711ce236a28d81ef84644b9669ee454c6673e0707f540739ae6e1451e"
+    },
+    "Measured open-trench wake profile": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "wake_mm": [
+          8.0,
+          6.892623669346542,
+          4.814464401486788,
+          2.2082308650454223,
+          0.3163802837168006,
+          0.1368499463879247
+        ]
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025,
+        "slow_reversal_2_mm_s": 0.00025,
+        "fast_reversal_6_mm_s": 0.00025
+      },
+      "origin_prediction_archive_sha256": "119abe8e4ac847af8396576daf2c68641b1b7da35393182d8bad307d2a0e874d"
+    },
+    "Wake profile with flow rejuvenation": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "wake_mm": [
+          8.0,
+          6.892623669346542,
+          4.814464401486788,
+          2.2082308650454223,
+          0.3163802837168006,
+          0.1368499463879247
+        ],
+        "Ly_mm": 0.5912389196405695
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025,
+        "slow_reversal_2_mm_s": 0.00025,
+        "fast_reversal_6_mm_s": 0.00025
+      },
+      "origin_prediction_archive_sha256": "936aeb734aa7b6a87d6034f45d76a3b56c1aef1cceea981e5264c66737525fbb"
+    },
+    "Receding-face contact retention": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "retreat_law": "threshold",
+        "Lr_mm": 0.02557457777298854,
+        "phi_r": 1.0,
+        "psi_act": 0.24061922369865854
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025,
+        "slow_reversal_2_mm_s": 0.00025,
+        "fast_reversal_6_mm_s": 0.00025
+      },
+      "origin_prediction_archive_sha256": "ad926081487190c67c0de238e2375816d2052cbc3be7108fc556cc3be71f13f3"
+    },
+    "Wake, rejuvenation and retention": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "wake_mm": [
+          8.0,
+          6.892623669346542,
+          4.814464401486788,
+          2.2082308650454223,
+          0.3163802837168006,
+          0.1368499463879247
+        ],
+        "Ly_mm": 0.5912389196405695,
+        "retreat_law": "threshold",
+        "Lr_mm": 0.02557457777298854,
+        "phi_r": 1.0,
+        "psi_act": 0.24061922369865854
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025,
+        "slow_reversal_2_mm_s": 0.000125,
+        "fast_reversal_6_mm_s": 0.000125
+      },
+      "origin_prediction_archive_sha256": "278903c414e8079a3b206e6fd08086bf40a5b768497919ea09f79d9cd6ace871"
+    },
+    "Flow rejuvenation, 100 ms sensitivity": {
+      "variant": "two_length",
+      "parameter_overrides": {
+        "eta": 0.13,
+        "tau_E_s": 0.1,
+        "Ly_mm": 2.4944031151620103
+      },
+      "step_limits_s": {
+        "soft_braking": 0.00025
+      },
+      "origin_prediction_archive_sha256": "93abddd44fa6e933969ad3831089e411e595dfc855e0f781e3fb547d50a63ec8"
+    }
+  }
+}
